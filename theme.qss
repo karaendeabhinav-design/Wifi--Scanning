@@ -1,0 +1,43 @@
+/* AirSight Hacker Theme QSS */
+QWidget {
+    background-color: #101010;
+    color: #39ff14;
+    font-family: 'Fira Mono', 'Consolas', 'Courier New', monospace;
+    font-size: 14px;
+}
+QTableView, QListView {
+    background-color: #181818;
+    gridline-color: #222;
+    color: #39ff14;
+    selection-background-color: #222;
+    selection-color: #ff1744;
+}
+QHeaderView::section {
+    background-color: #222;
+    color: #39ff14;
+    border: 1px solid #39ff14;
+}
+QToolBar {
+    background: #181818;
+    border-bottom: 1px solid #39ff14;
+}
+QPushButton {
+    background-color: #222;
+    color: #39ff14;
+    border: 1px solid #39ff14;
+    border-radius: 3px;
+    padding: 4px 12px;
+}
+QPushButton:hover {
+    background-color: #39ff14;
+    color: #101010;
+}
+QLabel#title {
+    color: #39ff14;
+    font-size: 20px;
+    font-weight: bold;
+}
+QStatusBar {
+    background: #181818;
+    color: #39ff14;
+}

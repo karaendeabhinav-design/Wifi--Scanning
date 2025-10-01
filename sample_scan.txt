@@ -1,0 +1,19 @@
+# Sample iwlist scan output for demo mode
+Cell 01 - Address: 00:1A:2B:3C:4D:5E
+          Channel:6
+          Frequency:2.437 GHz (Channel 6)
+          Quality=70/70  Signal level=-40 dBm  
+          Encryption key:on
+          ESSID:"HomeNetwork"
+          Bit Rates:54 Mb/s
+          IE: WPA Version 1
+          IE: WPA2 Version 1
+          Beacon interval: 100
+Cell 02 - Address: F4:EC:38:AA:BB:CC
+          Channel:11
+          Frequency:2.462 GHz (Channel 11)
+          Quality=50/70  Signal level=-60 dBm  
+          Encryption key:off
+          ESSID:"GuestWiFi"
+          Bit Rates:54 Mb/s
+          Beacon interval: 100

@@ -1,0 +1,2 @@
+# AirSight Audit Log
+# Format: timestamp, operator, action, details
